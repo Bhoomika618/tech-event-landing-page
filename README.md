@@ -89,3 +89,14 @@ Frontend Developer (BCA Student)
 ## 📄 License
 
 This project is created for educational and portfolio purposes.
+
+📸 Project Preview
+
+🏠 Home Section
+[Home Screenshot](assets/screenshot1.png)
+
+📅 Schedule Section
+[Schedule Screenshot](assets/screenshot2.png)
+
+📝 Registration Section
+[Registration Screenshot](assets/screenshot3.png)
