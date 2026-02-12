@@ -93,10 +93,11 @@ This project is created for educational and portfolio purposes.
 📸 Project Preview
 
 🏠 Home Section
-[Home Screenshot](assets/screenshot1.png)
+[Home Screenshot](assets/Screenshot-1.png)
 
 📅 Schedule Section
-[Schedule Screenshot](assets/screenshot2.png)
+[Schedule Screenshot](assets/Screenshot-2.png)
 
 📝 Registration Section
-[Registration Screenshot](assets/screenshot3.png)
+[Registration Screenshot](assets/Screenshot-3.png)
+                        (assets/Screenshot-4.png)  
