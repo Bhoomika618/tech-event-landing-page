@@ -98,6 +98,6 @@ This project is created for educational and portfolio purposes.
 📅 Schedule Section
 [Schedule Screenshot](assets/Screenshot-2.png)
 
-📝 Registration Section
-[Registration Screenshot](assets/Screenshot-3.png)
-                        (assets/Screenshot-4.png)  
+📝 Responsive Section
+[Screenshot](assets/Screenshot-3.png)
+[Mobile responsive ](assets/Screenshot-4.png)  
