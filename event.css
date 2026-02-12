@@ -1,0 +1,274 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background:radial-gradient(circle at top left, #1e3a8a 0%, transparent 40%),
+    radial-gradient(circle at bottom right, #0ea5e9 0%, transparent 40%),#0f172a;
+
+    color: #e2e8f0;
+}
+a {
+    color: #e2e8f0;
+}
+
+a {
+    text-decoration: none;
+
+    color: #e2e8f0;
+}
+
+/* ---------------- HEADER ---------------- */
+
+header {
+    background-color: #111827;
+    padding: 25px 0 ;
+    text-align: center;
+    border-bottom: 1px solid #1f2937;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+/* ---------------- NAV ---------------- */
+
+.top-bar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    background-color: #0f172a;
+    text-align: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #1f2937;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    
+}
+
+nav a {
+    color: #e2e8f0;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #00d4ff;
+}
+
+/* ---------------- SECTION CARD ---------------- */
+
+section {
+    width: 90%;
+    max-width: 1100px;
+    padding: 60px 40px;
+    margin: 60px auto;
+    background-color: #1e293b;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    animation: fadeIn 0.8s ease forwards;
+}
+
+/* Fade Animation */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+section:hover {
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+}
+
+section h2 {
+    color: #00d4ff;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+}
+
+/* ---------------- TABLE ---------------- */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th,
+table td {
+    padding: 14px;
+    border: 1px solid #334155;
+    text-align: left;
+}
+
+table th {
+    background-color: #0f172a;
+    color: #00d4ff;
+}
+
+table tr:nth-child(even) {
+    background-color: #172033;
+}
+
+/* ---------------- TOPICS GRID ---------------- */
+
+.topics-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 0;
+    list-style: none;
+}
+
+.topics-list li {
+    background-color: #0f172a;
+    padding: 18px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.topics-list li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 12px #00d4ff;
+}
+
+/* ---------------- FORM ---------------- */
+
+form {
+    max-width: 600px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 22px;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    font-size: 1rem;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    transition: 0.3s ease;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #00d4ff;
+    box-shadow: 0 0 10px rgba(0, 212, 255, 0.4);
+    outline: none;
+}
+
+form button {
+    background-color: #00d4ff;
+    color: #0f172a;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: none;
+    padding: 16px 28px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+form button:hover {
+    background-color: #0ea5e9;
+    box-shadow: 0 0 15px #00d4ff;
+}
+
+/* ---------------- FOOTER ---------------- */
+
+footer {
+    background-color: #020617;
+    color: #94a3b8;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+
+.footer-links {
+    margin: 15px 0;
+}
+
+.footer-links a {
+    color: #e2e8f0;
+    margin: 0 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #00d4ff;
+}
+
+footer h3 {
+    color: #00d4ff;
+    margin-bottom: 10px;
+}
+
+.footer .copyright {
+    font-size: 14px;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+@media (max-width: 768px) {
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    section {
+        width: 95%;
+        padding: 40px 20px;
+        margin: 40px auto;
+    }
+
+    .topics-list {
+        grid-template-columns: 1fr;
+    }
+
+    table th,
+    table td {
+        font-size: 14px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    form button {
+        width: 100%;
+    }
+}
